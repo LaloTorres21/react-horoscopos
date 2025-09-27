@@ -1,0 +1,56 @@
+/* src/components/Card_fecha.css */
+.cosmic-card {
+    background: linear-gradient(145deg, #1f2a40, #0a111a); /* Degradado oscuro */
+    border: 1px solid #3a4759;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(100, 149, 237, 0.2); /* Sombra con brillo azul */
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    color: #e0e0e0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.cosmic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 20px rgba(135, 206, 250, 0.4);
+}
+
+.cosmic-card h2 {
+    color: #87cefa; /* Azul claro */
+    margin-bottom: 25px;
+    font-weight: 300;
+    font-size: 1.8em;
+}
+
+.cosmic-card label {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: 400;
+    color: #b0c4de;
+}
+
+.date-input-field {
+    width: calc(100% - 20px);
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #4a5a70;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    background-color: #0d141e;
+    color: #ffffff;
+    appearance: none; /* Mejor estética en algunos navegadores */
+}
+
+.date-input-field:focus {
+    outline: none;
+    border-color: #87cefa;
+    box-shadow: 0 0 8px rgba(135, 206, 250, 0.5);
+}
+
+.card-fecha-info {
+    font-size: 0.9em;
+    color: #667e9c;
+}
